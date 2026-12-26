@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সাইফুল এগ্রো - বরিশাল সদর, বরিশাল</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri & Noto Sans Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Hind Siliguri', 'Noto Sans Bengali', 'sans-serif'],
+                    },
+                    colors: {
+                        agro: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        },
+                        gold: {
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+        }
+        /* Smooth custom shadow for cards */
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(20, 83, 45, 0.1), 0 8px 10px -6px rgba(20, 83, 45, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-agro-500 selection:text-white">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-agro-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-agro-600 to-agro-800 flex items-center justify-center text-white shadow-md">
+                    <i class="fa-solid fa-seedling text-lg text-gold-400"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-bold text-agro-900 block leading-none">সাইফুল এগ্রো</span>
+                    <span class="text-xs text-agro-600 font-medium">বরিশাল সদর, বরিশাল</span>
+                </div>
+            </a>
+
+            <div class="flex items-center gap-3">
+                <a href="#order-section" class="hidden sm:inline-flex items-center gap-2 bg-agro-50 hover:bg-agro-100 text-agro-800 font-semibold px-4 py-2 rounded-full text-sm transition">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>অর্ডার করুন</span>
+                </a>
+                <a href="tel:01306018181" class="inline-flex items-center gap-2 bg-agro-700 hover:bg-agro-800 text-white font-semibold px-4 py-2 rounded-full text-sm shadow-sm transition">
+                    <i class="fa-solid fa-phone-volume text-gold-400"></i>
+                    <span>০১৩০৬-০১৮১৮১</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-agro-900 via-agro-800 to-agro-700 text-white">
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 text-center">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-1.5 rounded-full text-gold-400 text-sm font-medium mb-5">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>আমাদের ঠিকানা: বরিশাল সদর, বরিশাল</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-4 leading-tight">
+                আপনার ফসলের সুরক্ষায় বিশ্বস্ত প্রতিষ্ঠান <br>
+                <span class="text-gold-400">সাইফুল এগ্রো</span>
+            </h1>
+            
+            <p class="text-lg sm:text-xl text-agro-100 max-w-2xl mx-auto mb-8 leading-relaxed">
+                আসল ও মানসম্মত কীটনাশক এবং ছত্রাকনাশক এখন ঘরে বসেই অর্ডার করুন। বরিশালসহ সারা বাংলাদেশে দ্রুত হোম ডেলিভারি সুবিধা।
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-agro-900 font-bold px-8 py-3.5 rounded-xl shadow-lg transition text-lg">
+                    <i class="fa-solid fa-box-open"></i>
+                    <span>পণ্যগুলো দেখুন</span>
+                </a>
+                <a href="#order-section" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white border border-white/30 font-semibold px-8 py-3.5 rounded-xl transition text-lg">
+                    <i class="fa-brands fa-whatsapp text-xl text-green-300"></i>
+                    <span>সরাসরি অর্ডার করুন</span>
+                </a>
+            </div>
+
+            <!-- Trust Badges -->
+            <div class="mt-10 pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-sm text-agro-100">
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-circle-check text-gold-400 text-lg"></i>
+                    <span>১০০% আসল ও কার্যকরী পণ্য</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-truck-fast text-gold-400 text-lg"></i>
+                    <span>বরিশালে ডেলিভারি মাত্র ৭০৳</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-globe text-gold-400 text-lg"></i>
+                    <span>বরিশালের বাইরে মাত্র ১৩০৳</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <span class="text-agro-600 font-semibold text-sm uppercase tracking-wider">আমাদের কালেকশন</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-1">জনপ্রিয় কৃষি পণ্যসমূহ</h2>
+            <div class="w-20 h-1.5 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Product 1: Coragen -->
+            <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col">
+                <div class="relative bg-gradient-to-br from-emerald-50 to-teal-100 p-6 flex items-center justify-center h-64">
+                    <span class="absolute top-3 left-3 bg-agro-700 text-white text-xs font-bold px-3 py-1 rounded-full">১৮.৫ এসসি</span>
+                    <!-- Styled SVG Bottle for Coragen -->
+                    <svg viewBox="0 0 180 220" class="w-40 h-48 drop-shadow-md">
+                        <!-- Bottle Cap -->
+                        <rect x="65" y="15" width="50" height="28" rx="6" fill="#d8b4fe" stroke="#a855f7" stroke-width="2"/>
+                        <line x1="75" y1="15" x2="75" y2="43" stroke="#a855f7" stroke-width="1.5" opacity="0.5"/>
+                        <line x1="90" y1="15" x2="90" y2="43" stroke="#a855f7" stroke-width="1.5" opacity="0.5"/>
+                        <line x1="105" y1="15" x2="105" y2="43" stroke="#a855f7" stroke-width="1.5" opacity="0.5"/>
+                        <!-- Bottle Body -->
+                        <path d="M62 43 L118 43 L135 80 C140 90 140 100 140 115 L140 190 C140 202 132 208 120 208 L60 208 C48 208 40 202 40 190 L40 115 C40 100 40 90 45 80 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+                        <!-- Label -->
+                        <rect x="44" y="95" width="92" height="90" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+                        <rect x="44" y="95" width="92" height="28" rx="8" fill="#581c87"/>
+                        <text x="90" y="114" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">কোরাজেন</text>
+                        <text x="90" y="136" text-anchor="middle" fill="#1e293b" font-size="11" font-weight="bold">Coragen®</text>
+                        <text x="90" y="152" text-anchor="middle" fill="#16a34a" font-size="9" font-weight="bold">18.5 SC</text>
+                        <path d="M55 168 Q90 158 125 168 L125 178 L55 178 Z" fill="#22c55e" opacity="0.8"/>
+                        <text x="90" y="176" text-anchor="middle" fill="#14532d" font-size="7" font-weight="bold">মাজরা পোকা দমন</text>
+                    </svg>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start gap-2 mb-2">
+                        <h3 class="text-xl font-bold text-slate-900">কোরাজেন (Coragen)</h3>
+                        <span class="text-xl font-extrabold text-agro-700 whitespace-nowrap">২৮০৳</span>
+                    </div>
+                    <p class="text-sm text-agro-700 font-medium mb-3">১৮.৫ এসসি (ক্লোরেন্ট্রানিলিপ্রোল)</p>
+                    <p class="text-slate-600 text-sm mb-6 flex-1">
+                        ধান গাছের সুরক্ষায়, মাজরা পোকা সফলভাবে দমন করে। গাছকে ঘন সবুজ ও সমভাবে বেড়ে তুলতে সাহায্য করে।
+                    </p>
+                    <button onclick="addProductToOrder('coragen')" class="w-full bg-agro-700 hover:bg-agro-800 active:scale-[0.98] text-white font-bold py-3 px-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>অর্ডার করুন</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 2: P-Bin 50ml -->
+            <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col">
+                <div class="relative bg-gradient-to-br from-green-50 to-lime-100 p-6 flex items-center justify-center h-64">
+                    <span class="absolute top-3 left-3 bg-agro-700 text-white text-xs font-bold px-3 py-1 rounded-full">৫০ মিলি | ৩২.৫ এসসি</span>
+                    <!-- Styled SVG Bottle for P-Bin -->
+                    <svg viewBox="0 0 180 220" class="w-40 h-48 drop-shadow-md">
+                        <!-- Bottle Cap -->
+                        <rect x="65" y="18" width="50" height="25" rx="5" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+                        <!-- Bottle Body -->
+                        <path d="M58 43 L122 43 L138 78 L138 192 C138 202 130 208 118 208 L62 208 C50 208 42 202 42 192 L42 78 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+                        <!-- Label -->
+                        <rect x="46" y="88" width="88" height="100" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+                        <rect x="46" y="88" width="88" height="32" rx="6" fill="#15803d"/>
+                        <text x="90" y="109" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">পি-বিন</text>
+                        <text x="90" y="138" text-anchor="middle" fill="#14532d" font-size="10" font-weight="bold">P-Bin 32.5 SC</text>
+                        <text x="90" y="155" text-anchor="middle" fill="#475569" font-size="9">পরিমাণ: ৫০ মিলি</text>
+                        <!-- Leaf Icon -->
+                        <path d="M90 165 Q105 162 102 178 Q88 182 90 165 Z" fill="#22c55e"/>
+                        <path d="M90 165 Q75 162 78 178 Q92 182 90 165 Z" fill="#16a34a"/>
+                    </svg>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start gap-2 mb-2">
+                        <h3 class="text-xl font-bold text-slate-900">পি-বিন ৫০মিলি</h3>
+                        <span class="text-xl font-extrabold text-agro-700 whitespace-nowrap">২৩০৳</span>
+                    </div>
+                    <p class="text-sm text-agro-700 font-medium mb-3">৩২.৫ এসসি (এ্যাজোক্সিস্ট্রবিন + ডাইফেনোকোনাজল)</p>
+                    <p class="text-slate-600 text-sm mb-6 flex-1">
+                        ধানের খোল পোড়া ও খোল পঁচা রোগের অত্যন্ত কার্যকরী সমাধান। প্রতিষেধক ও প্রতিরোধক উভয় হিসেবেই কাজ করে।
+                    </p>
+                    <button onclick="addProductToOrder('pbin')" class="w-full bg-agro-700 hover:bg-agro-800 active:scale-[0.98] text-white font-bold py-3 px-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>অর্ডার করুন</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 3: Gilzim 50g -->
+            <div class="product-card bg-white rounded-2xl border border-slate-200 overflow-hidden flex flex-col">
+                <div class="relative bg-gradient-to-br from-amber-50 to-orange-100 p-6 flex items-center justify-center h-64">
+                    <span class="absolute top-3 left-3 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">৫০ গ্রাম | ৫০ ডব্লিউ পি</span>
+                    <!-- Styled SVG Packet for Gilzim -->
+                    <svg viewBox="0 0 180 220" class="w-40 h-48 drop-shadow-md">
+                        <!-- Packet Outer -->
+                        <rect x="30" y="18" width="120" height="184" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/>
+                        <!-- Top & Bottom Gold Seal -->
+                        <rect x="30" y="18" width="120" height="22" fill="#d97706"/>
+                        <rect x="30" y="180" width="120" height="22" fill="#d97706"/>
+                        <!-- Red V Banner -->
+                        <polygon points="30,85 90,115 150,85 150,95 90,125 30,95" fill="#dc2626"/>
+                        <!-- Title -->
+                        <text x="90" y="65" text-anchor="middle" fill="#1e293b" font-size="20" font-weight="bold">গিলজিম</text>
+                        <text x="90" y="82" text-anchor="middle" fill="#78350f" font-size="10" font-weight="bold">কার্বেনডাজিম ৫০ ডব্লিউ পি</text>
+                        <!-- Plant Graphic -->
+                        <path d="M90 170 L90 132 M90 158 L72 145 M90 150 L108 138 M90 142 L76 130" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="72" cy="143" r="5" fill="#22c55e"/>
+                        <circle cx="108" cy="136" r="5" fill="#22c55e"/>
+                        <circle cx="76" cy="128" r="4" fill="#4ade80"/>
+                        <!-- Weight Badge -->
+                        <rect x="38" y="150" width="38" height="20" rx="10" fill="#dc2626"/>
+                        <text x="57" y="164" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="bold">৫০ গ্রাম</text>
+                    </svg>
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex justify-between items-start gap-2 mb-2">
+                        <h3 class="text-xl font-bold text-slate-900">গিলজিম ৫০গ্রাম</h3>
+                        <span class="text-xl font-extrabold text-agro-700 whitespace-nowrap">৭০৳</span>
+                    </div>
+                    <p class="text-sm text-amber-700 font-medium mb-3">৫০ ডব্লিউ পি (কার্বেনডাজিম)</p>
+                    <p class="text-slate-600 text-sm mb-6 flex-1">
+                        কার্বেনডাজিম প্রবাহমান ছত্রাকনাশক। বিভিন্ন ফসলের ছত্রাকজনিত রোগ দমনে দ্রুত ও দীর্ঘস্থায়ী সুরক্ষা দেয়।
+                    </p>
+                    <button onclick="addProductToOrder('gilzim')" class="w-full bg-agro-700 hover:bg-agro-800 active:scale-[0.98] text-white font-bold py-3 px-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>অর্ডার করুন</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery & Interactive Order Calculator Section -->
+    <section id="order-section" class="py-16 bg-agro-50 border-t border-agro-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span class="text-agro-600 font-semibold text-sm uppercase tracking-wider">সহজ অর্ডার ফর্ম</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-1">অর্ডার ক্যালকুলেটর</h2>
+                <p class="text-slate-600 mt-2">আপনার প্রয়োজনীয় পণ্যের পরিমাণ নির্বাচন করুন এবং নিচের তথ্য পূরণ করে অর্ডার কনফার্ম করুন।</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl border border-agro-100 overflow-hidden">
+                <!-- Delivery Rate Banner -->
+                <div class="bg-agro-800 text-white px-6 py-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
+                    <span class="flex items-center gap-2">
+                        <i class="fa-solid fa-truck text-gold-400"></i>
+                        ডেলিভারি চার্জ:
+                    </span>
+                    <span class="font-semibold text-gold-300">বরিশালে: ৭০৳</span>
+                    <span class="hidden sm:inline text-white/40">|</span>
+                    <span class="font-semibold text-gold-300">বরিশালের বাইরে: ১৩০৳</span>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-8">
+                    <!-- Step 1: Product Quantities -->
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-full bg-agro-700 text-white text-sm flex items-center justify-center">১</span>
+                            পণ্যের পরিমাণ নির্বাচন করুন
+                        </h3>
+
+                        <div class="space-y-3" id="calculator-products">
+                            <!-- Coragen Row -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">কোরাজেন (Coragen) - ১৮.৫ এসসি</h4>
+                                    <p class="text-sm text-agro-700 font-semibold">একক মূল্য: ২৮০৳</p>
+                                </div>
+                                <div class="flex items-center justify-between sm:justify-end gap-4">
+                                    <div class="flex items-center bg-white border border-slate-300 rounded-lg overflow-hidden">
+                                        <button type="button" onclick="updateQty('coragen', -1)" class="w-10 h-10 flex items-center justify-center text-slate-700 hover:bg-slate-100 font-bold text-lg transition">-</button>
+                                        <span id="qty-coragen" class="w-10 text-center font-bold text-slate-900">০</span>
+                                        <button type="button" onclick="updateQty('coragen', 1)" class="w-10 h-10 flex items-center justify-center text-slate-700 hover:bg-slate-100 font-bold text-lg transition">+</button>
+                                    </div>
+                                    <div class="w-24 text-right font-bold text-slate-900" id="sub-coragen">০৳</div>
+                                </div>
+                            </div>
+
+                            <!-- P-Bin Row -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">পি-বিন ৫০মিলি (P-Bin) - ৩২.৫ এসসি</h4>
+                                    <p class="text-sm text-agro-700 font-semibold">একক মূল্য: ২৩০৳</p>
+                                </div>
+                                <div class="flex items-center justify-between sm:justify-end gap-4">
+                                    <div class="flex items-center bg-white border border-slate-300 rounded-lg overflow-hidden">
+                                        <button type="button" onclick="updateQty('pbin', -1)" class="w-10 h-10 flex items-center justify-center text-slate-700 hover:bg-slate-100 font-bold text-lg transition">-</button>
+                                        <span id="qty-pbin" class="w-10 text-center font-bold text-slate-900">০</span>
+                                        <button type="button" onclick="updateQty('pbin', 1)" class="w-10 h-10 flex items-center justify-center text-slate-700 hover:bg-slate-100 font-bold text-lg transition">+</button>
+                                    </div>
+                                    <div class="w-24 text-right font-bold text-slate-900" id="sub-pbin">০৳</div>
+                                </div>
+                            </div>
+
+                            <!-- Gilzim Row -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">গিলজিম ৫০গ্রাম (Gilzim) - ৫০ ডব্লিউ পি</h4>
+                                    <p class="text-sm text-agro-700 font-semibold">একক মূল্য: ৭০৳</p>
+                                </div>
+                                <div class="flex items-center justify-between sm:justify-end gap-4">
+                                    <div class="flex items-center bg-white border border-slate-300 rounded-lg overflow-hidden">
+                                        <button type="button" onclick="updateQty('gilzim', -1)" class="w-10 h-10 flex items-center justify-center text-slate-700 hover:bg-slate-100 font-bold text-lg transition">-</button>
+                                        <span id="qty-gilzim" class="w-10 text-center font-bold text-slate-900">০</span>
+                                        <button type="button" onclick="updateQty('gilzim', 1)" class="w-10 h-10 flex items-center justify-center text-slate-700 hover:bg-slate-100 font-bold text-lg transition">+</button>
+                                    </div>
+                                    <div class="w-24 text-right font-bold text-slate-900" id="sub-gilzim">০৳</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Delivery Area -->
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-full bg-agro-700 text-white text-sm flex items-center justify-center">২</span>
+                            ডেলিভারি এলাকা নির্বাচন করুন
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <label class="cursor-pointer relative flex items-center gap-3 p-4 rounded-xl border-2 border-agro-600 bg-agro-50 transition" id="label-barishal">
+                                <input type="radio" name="delivery" value="70" checked onchange="calculateTotal()" class="w-5 h-5 text-agro-600 accent-agro-700">
+                                <div>
+                                    <span class="font-bold text-slate-900 block">বরিশালের ভিতরে</span>
+                                    <span class="text-sm text-agro-700 font-semibold">ডেলিভারি চার্জ: ৭০৳</span>
+                                </div>
+                            </label>
+                            <label class="cursor-pointer relative flex items-center gap-3 p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-agro-300 transition" id="label-outside">
+                                <input type="radio" name="delivery" value="130" onchange="calculateTotal()" class="w-5 h-5 text-agro-600 accent-agro-700">
+                                <div>
+                                    <span class="font-bold text-slate-900 block">বরিশালের বাইরে</span>
+                                    <span class="text-sm text-slate-600 font-semibold">ডেলিভারি চার্জ: ১৩০৳</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Total Summary Box -->
+                    <div class="bg-slate-900 text-white rounded-2xl p-6 space-y-2.5">
+                        <div class="flex justify-between text-slate-300 text-sm sm:text-base">
+                            <span>পণ্যের মোট দাম:</span>
+                            <span id="summary-subtotal">০৳</span>
+                        </div>
+                        <div class="flex justify-between text-slate-300 text-sm sm:text-base">
+                            <span>ডেলিভারি চার্জ (<span id="summary-area-label">বরিশালের ভিতরে</span>):</span>
+                            <span id="summary-delivery">৭০৳</span>
+                        </div>
+                        <div class="border-t border-slate-700 pt-3 flex justify-between items-center text-xl font-bold">
+                            <span>সর্বমোট বিল:</span>
+                            <span class="text-gold-400 text-2xl" id="summary-total">০৳</span>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Customer Info -->
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-full bg-agro-700 text-white text-sm flex items-center justify-center">৩</span>
+                            আপনার তথ্য দিন
+                        </h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1.5">আপনার নাম <span class="text-red-500">*</span></label>
+                                <input type="text" id="cust-name" placeholder="যেমন: মোঃ রহিম উদ্দিন" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-agro-600 focus:ring-2 focus:ring-agro-200 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1.5">মোবাইল নাম্বার <span class="text-red-500">*</span></label>
+                                <input type="tel" id="cust-phone" placeholder="যেমন: 017XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-agro-600 focus:ring-2 focus:ring-agro-200 outline-none transition">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-sm font-semibold text-slate-700 mb-1.5">পূর্ণ ঠিকানা <span class="text-red-500">*</span></label>
+                                <textarea id="cust-address" rows="2" placeholder="গ্রাম/মহল্লা, ইউনিয়ন/উপজেলা, জেলা" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-agro-600 focus:ring-2 focus:ring-agro-200 outline-none transition"></textarea>
+                            </div>
+                        </div>
+                        <p id="form-error" class="hidden mt-3 text-sm font-semibold text-red-600 bg-red-50 border border-red-200 rounded-lg px-4 py-2"></p>
+                    </div>
+
+                    <!-- Confirm Order Button -->
+                    <button type="button" onclick="confirmOrder()" class="w-full bg-green-600 hover:bg-green-700 active:scale-[0.99] text-white font-bold py-4 px-6 rounded-2xl shadow-lg shadow-green-600/30 transition flex items-center justify-center gap-3 text-lg">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>হোয়াটসঅ্যাপে অর্ডার কনফার্ম করুন</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <footer class="bg-agro-900 text-agro-100 py-12 border-t-4 border-gold-500">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-2.5 mb-2">
+                        <i class="fa-solid fa-seedling text-2xl text-gold-400"></i>
+                        <span class="text-2xl font-bold text-white">সাইফুল এগ্রো</span>
+                    </div>
+                    <p class="text-sm text-agro-200">বিশ্বস্ত কৃষি পণ্য ও কীটনাশক বিক্রয় কেন্দ্র</p>
+                </div>
+
+                <div class="space-y-2">
+                    <p class="flex items-center justify-center md:justify-start gap-2">
+                        <i class="fa-solid fa-location-dot text-gold-400"></i>
+                        <span>ঠিকানা: বরিশাল সদর, বরিশাল।</span>
+                    </p>
+                    <p class="flex items-center justify-center md:justify-start gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-400 text-lg"></i>
+                        <span>হোয়াটসঅ্যাপ / ফোন: <a href="tel:01306018181" class="text-white font-bold hover:underline">01306-018181</a></span>
+                    </p>
+                </div>
+
+                <div class="flex justify-center md:justify-end">
+                    <a href="tel:01306018181" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-agro-900 font-bold px-6 py-3 rounded-xl shadow transition">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>কল করুন</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-white/10 text-center text-xs text-agro-300">
+                © ২০২৬ সাইফুল এগ্রো। সর্বস্বত্ব সংরক্ষিত।
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Summary Modal -->
+    <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl overflow-hidden animate-[fadeIn_0.2s_ease-out]">
+            <div class="bg-green-600 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <h3 class="text-lg font-bold">অর্ডার সামারি তৈরি হয়েছে</h3>
+                </div>
+                <button onclick="closeModal()" class="text-white/80 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            
+            <div class="p-6 space-y-4">
+                <p class="text-sm text-slate-600">
+                    নিচের অর্ডার তথ্যটি কপি করে আমাদের হোয়াটসঅ্যাপ নাম্বারে (<strong>01306-018181</strong>) পাঠিয়ে দিন অথবা সরাসরি নিচের বাটনে ক্লিক করুন।
+                </p>
+
+                <div class="relative">
+                    <textarea id="order-summary-text" readonly rows="8" class="w-full p-3.5 text-sm bg-slate-50 border border-slate-300 rounded-xl font-medium text-slate-800 outline-none resize-none"></textarea>
+                </div>
+
+                <div id="copy-success" class="hidden text-center text-sm font-semibold text-green-700 bg-green-50 py-1.5 rounded-lg border border-green-200">
+                    <i class="fa-solid fa-check mr-1"></i> অর্ডার তথ্য কপি করা হয়েছে!
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <button onclick="copySummary()" class="w-full bg-slate-800 hover:bg-slate-900 text-white font-semibold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>কপি করুন</span>
+                    </button>
+                    <a id="whatsapp-direct-link" href="#" target="_blank" class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-4 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>হোয়াটসঅ্যাপে পাঠান</span>
+                    </a>
+                </div>
+
+                <div class="pt-2 text-center border-t border-slate-100">
+                    <a href="tel:01306018181" class="text-sm font-semibold text-agro-700 hover:underline">
+                        <i class="fa-solid fa-phone mr-1"></i> সরাসরি কল করুন: 01306-018181
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Product Data
+        const products = {
+            coragen: { name: 'কোরাজেন (Coragen) - ১৮.৫ এসসি', price: 280, qty: 0 },
+            pbin: { name: 'পি-বিন ৫০মিলি (P-Bin) - ৩২.৫ এসসি', price: 230, qty: 0 },
+            gilzim: { name: 'গিলজিম ৫০গ্রাম (Gilzim) - ৫০ ডব্লিউ পি', price: 70, qty: 0 }
+        };
+
+        // Helper: English digits to Bengali digits
+        function toBengaliNumber(num) {
+            const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            return num.toString().replace(/\d/g, d => bnDigits[d]);
+        }
+
+        // Add product from card button & scroll to calculator
+        function addProductToOrder(productKey) {
+            products[productKey].qty += 1;
+            calculateTotal();
+            const orderSection = document.getElementById('order-section');
+            if (orderSection) {
+                orderSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Update product quantity via + / - buttons
+        function updateQty(productKey, change) {
+            const newQty = products[productKey].qty + change;
+            if (newQty >= 0) {
+                products[productKey].qty = newQty;
+                calculateTotal();
+            }
+        }
+
+        // Real-time calculation
+        function calculateTotal() {
+            let subtotal = 0;
+
+            for (const key in products) {
+                const item = products[key];
+                const itemTotal = item.qty * item.price;
+                subtotal += itemTotal;
+
+                document.getElementById(`qty-${key}`).textContent = toBengaliNumber(item.qty);
+                document.getElementById(`sub-${key}`).textContent = `${toBengaliNumber(itemTotal)}৳`;
+            }
+
+            // Delivery Radio Styling & Calculation
+            const deliveryRadios = document.getElementsByName('delivery');
+            let deliveryCharge = 70;
+            let areaLabel = 'বরিশালের ভিতরে';
+
+            for (const radio of deliveryRadios) {
+                if (radio.checked) {
+                    deliveryCharge = parseInt(radio.value, 10);
+                    areaLabel = deliveryCharge === 70 ? 'বরিশালের ভিতরে' : 'বরিশালের বাইরে';
+                }
+            }
+
+            const labelBarishal = document.getElementById('label-barishal');
+            const labelOutside = document.getElementById('label-outside');
+            if (deliveryCharge === 70) {
+                labelBarishal.className = 'cursor-pointer relative flex items-center gap-3 p-4 rounded-xl border-2 border-agro-600 bg-agro-50 transition';
+                labelOutside.className = 'cursor-pointer relative flex items-center gap-3 p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-agro-300 transition';
+            } else {
+                labelOutside.className = 'cursor-pointer relative flex items-center gap-3 p-4 rounded-xl border-2 border-agro-600 bg-agro-50 transition';
+                labelBarishal.className = 'cursor-pointer relative flex items-center gap-3 p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-agro-300 transition';
+            }
+
+            const total = subtotal > 0 ? subtotal + deliveryCharge : 0;
+
+            document.getElementById('summary-subtotal').textContent = `${toBengaliNumber(subtotal)}৳`;
+            document.getElementById('summary-area-label').textContent = areaLabel;
+            document.getElementById('summary-delivery').textContent = `${toBengaliNumber(deliveryCharge)}৳`;
+            document.getElementById('summary-total').textContent = `${toBengaliNumber(total)}৳`;
+        }
+
+        // Validate & Open Order Modal
+        function confirmOrder() {
+            const errorBox = document.getElementById('form-error');
+            errorBox.classList.add('hidden');
+
+            let selectedItemsText = '';
+            let subtotal = 0;
+
+            for (const key in products) {
+                const item = products[key];
+                if (item.qty > 0) {
+                    const itemTotal = item.qty * item.price;
+                    subtotal += itemTotal;
+                    selectedItemsText += `- ${item.name} × ${toBengaliNumber(item.qty)}টি = ${toBengaliNumber(itemTotal)}৳\n`;
+                }
+            }
+
+            if (subtotal === 0) {
+                errorBox.textContent = 'দয়া করে অন্তত ১টি পণ্য নির্বাচন করুন।';
+                errorBox.classList.remove('hidden');
+                return;
+            }
+
+            const name = document.getElementById('cust-name').value.trim();
+            const phone = document.getElementById('cust-phone').value.trim();
+            const address = document.getElementById('cust-address').value.trim();
+
+            if (!name || !phone || !address) {
+                errorBox.textContent = 'দয়া করে আপনার নাম, মোবাইল নাম্বার এবং ঠিকানা সঠিকভাবে পূরণ করুন।';
+                errorBox.classList.remove('hidden');
+                return;
+            }
+
+            const deliveryCharge = parseInt(document.querySelector('input[name="delivery"]:checked').value, 10);
+            const areaLabel = deliveryCharge === 70 ? 'বরিশালের ভিতরে' : 'বরিশালের বাইরে';
+            const total = subtotal + deliveryCharge;
+
+            const message = 
+`আসসালামু আলাইকুম, আমি সাইফুল এগ্রো থেকে অর্ডার করতে চাই:
+
+*পণ্যের তালিকা:*
+${selectedItemsText}
+পণ্যের দাম: ${toBengaliNumber(subtotal)}৳
+ডেলিভারি চার্জ (${areaLabel}): ${toBengaliNumber(deliveryCharge)}৳
+*সর্বমোট বিল: ${toBengaliNumber(total)}৳*
+
+*ক্রেতার তথ্য:*
+নাম: ${name}
+মোবাইল: ${phone}
+ঠিকানা: ${address}`;
+
+            document.getElementById('order-summary-text').value = message;
+
+            // Prepare WhatsApp direct link
+            const waUrl = `https://wa.me/8801306018181?text=${encodeURIComponent(message)}`;
+            document.getElementById('whatsapp-direct-link').href = waUrl;
+
+            // Show modal
+            document.getElementById('copy-success').classList.add('hidden');
+            const modal = document.getElementById('order-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('order-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Copy summary using document.execCommand for iframe compatibility
+        function copySummary() {
+            const textarea = document.getElementById('order-summary-text');
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                document.getElementById('copy-success').classList.remove('hidden');
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+        }
+
+        // Initialize on load
+        calculateTotal();
+    </script>
+</body>
+</html>
